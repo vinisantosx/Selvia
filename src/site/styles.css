@@ -142,6 +142,7 @@ p { margin: 0 0 1rem; }
 .kit-table .sum th, .kit-table .sum td { color: #F4EFE6; }
 .kit-table .kit-price th { color: #F4EFE6; font-weight: 600; }
 .kit-table .kit-price td { font-family: var(--font-display); font-size: 2rem; color: #F4EFE6; border-bottom: 0; }
+.kit-table .kit-price .was { font-family: var(--font-body, inherit); font-size: 1rem; opacity: .7; margin-right: 6px; }
 .saving { background: rgba(244,239,230,.08); border-radius: var(--radius-s); padding: 12px 16px; color: #DDE5D7; margin-bottom: 1.4rem; }
 .saving strong { color: #F4EFE6; }
 

@@ -181,7 +181,7 @@ ${canonical ? `<meta property="og:url" content="${canonical}">` : ""}
         <tbody>${kitMath.items.map((p) => `<tr><th scope="row">${esc(p.name)}</th><td>${formatBRL(p.priceCents)}</td></tr>`).join("")}</tbody>
         <tfoot>
           <tr class="sum"><th scope="row">Soma dos preços individuais</th><td>${formatBRL(kitMath.sumCents)}</td></tr>
-          <tr class="kit-price"><th scope="row">Preço do kit</th><td>${formatBRL(kit.priceCents)}</td></tr>
+          <tr class="kit-price"><th scope="row">Preço do kit</th><td><s class="was"><span class="sr-only">De </span>${formatBRL(kitMath.sumCents)}</s> <span class="sr-only">por </span>${formatBRL(kit.priceCents)}</td></tr>
         </tfoot>
       </table>
       <p class="saving">Você economiza <strong>${formatBRL(kitMath.savingCents)}</strong> (${kitMath.savingPct}%) em relação à compra separada, pelos preços praticados hoje.</p>

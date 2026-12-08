@@ -23,13 +23,17 @@ for (const p of [...fixture.products, fixture.kit]) { p.status = "published"; p.
 const fixtureFile = path.join(tmp, "products.test.json");
 fs.writeFileSync(fixtureFile, JSON.stringify(fixture));
 
-test("config padrão: nenhum link de checkout inventado, botões em 'Em breve'", () => {
+test("config padrão: só links de checkout cadastrados e de host permitido", () => {
   const out = path.join(tmp, "default");
   const r = build(out);
   assert.equal(r.status, 0, r.stderr);
   const html = fs.readFileSync(path.join(out, "index.html"), "utf8");
-  assert.equal((html.match(/data-checkout=/g) || []).length, 0);
-  assert.equal((html.match(/is-soon/g) || []).length, 5);
+  const sold = [...catalog.products, catalog.kit].filter((p) => p.status === "published" && p.checkoutUrl);
+  for (const p of sold) {
+    assert.ok(catalog.checkoutHosts.includes(new URL(p.checkoutUrl).hostname), p.id);
+    assert.ok(html.includes(p.checkoutUrl), p.id);
+  }
+  assert.equal((html.match(/is-soon/g) || []).length, 5 - sold.length);
 });
 
 test("economia do kit calculada dos preços reais", () => {
@@ -50,7 +54,7 @@ test("dist não contém PDFs nem a pasta private", () => {
 });
 
 test("config inválida (http, publicado sem link) é recusada", () => {
-  const bad = structuredClone(catalog); bad.products[0].checkoutUrl = "http://inseguro.test"; bad.products[1].status = "published";
+  const bad = structuredClone(catalog); bad.products[0].checkoutUrl = "http://inseguro.test"; bad.products[1].status = "published"; bad.products[1].checkoutUrl = "";
   const f = path.join(tmp, "bad.json"); fs.writeFileSync(f, JSON.stringify(bad));
   const r = build(path.join(tmp, "bad"), f);
   assert.equal(r.status, 1);

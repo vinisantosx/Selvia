@@ -9,7 +9,7 @@
     {
       "id": "projeto-15-dias",
       "order": 1,
-      "status": "review",
+      "status": "published",
       "name": "Projeto 15 Dias",
       "fullName": "Projeto 15 Dias — Movimento, Alimentação e Bem-Estar",
       "subtitle": "Uma jornada prática para movimentar o corpo, melhorar seus hábitos alimentares e construir uma rotina mais saudável.",
@@ -34,13 +34,13 @@
       "format": "E-book em PDF",
       "pdf": "projeto-15-dias.pdf",
       "cover": "assets/covers/projeto-15-dias.png",
-      "checkoutUrl": "",
+      "checkoutUrl": "https://pay.kiwify.com.br/hu8MTVQ",
       "review": "Exercícios: profissional de Educação Física (CREF). Alimentação: conteúdo educativo baseado em publicações oficiais."
     },
     {
       "id": "planejamento-alimentar-30-dias",
       "order": 2,
-      "status": "review",
+      "status": "published",
       "name": "Planejamento Alimentar",
       "fullName": "Planejamento Alimentar — 30 Dias de Organização e Equilíbrio",
       "subtitle": "Um guia para organizar suas refeições, variar o prato e planejar as compras da semana.",
@@ -65,13 +65,13 @@
       "format": "E-book em PDF",
       "pdf": "planejamento-alimentar-30-dias.pdf",
       "cover": "assets/covers/planejamento-alimentar-30-dias.png",
-      "checkoutUrl": "",
+      "checkoutUrl": "https://pay.kiwify.com.br/E0ApMEL",
       "review": "Conteúdo educativo baseado em publicações oficiais (Ministério da Saúde, ANVISA). Revisão por nutricionista recomendada, não obrigatória para conteúdo educativo geral."
     },
     {
       "id": "desafio-habitos-30-dias",
       "order": 3,
-      "status": "review",
+      "status": "published",
       "name": "Desafio de Hábitos",
       "fullName": "Desafio 30 Dias — Construindo uma Rotina Mais Saudável",
       "subtitle": "Trinta pequenas ações de autocuidado, uma por dia, para criar consistência sem exageros.",
@@ -95,13 +95,13 @@
       "format": "E-book em PDF",
       "pdf": "desafio-habitos-30-dias.pdf",
       "cover": "assets/covers/desafio-habitos-30-dias.png",
-      "checkoutUrl": "",
+      "checkoutUrl": "https://pay.kiwify.com.br/2EOVVgh",
       "review": "Movimento: profissional de Educação Física (CREF). Alimentação: conteúdo educativo baseado em publicações oficiais."
     },
     {
       "id": "pilates-do-zero",
       "order": 4,
-      "status": "review",
+      "status": "published",
       "name": "Pilates do Zero",
       "fullName": "Pilates do Zero — Guia Prático para Começar em Casa",
       "subtitle": "Fundamentos, movimentos básicos ilustrados e sequências introdutórias para praticar com segurança.",
@@ -126,13 +126,13 @@
       "format": "E-book em PDF",
       "pdf": "pilates-do-zero.pdf",
       "cover": "assets/covers/pilates-do-zero.png",
-      "checkoutUrl": "",
+      "checkoutUrl": "https://pay.kiwify.com.br/DIeRmme",
       "review": "Profissional de Educação Física habilitado (CREF) — obrigatório antes da venda."
     }
   ],
   "kit": {
     "id": "kit-completo",
-    "status": "review",
+    "status": "published",
     "name": "Kit Completo Sálvia",
     "subtitle": "Os quatro programas juntos, para cuidar do movimento, da alimentação e dos hábitos.",
     "priceCents": 4990,
@@ -143,6 +143,6 @@
       "pilates-do-zero"
     ],
     "cover": "assets/covers/kit-completo.png",
-    "checkoutUrl": ""
+    "checkoutUrl": "https://pay.kiwify.com.br/N5pSpQo"
   }
 }

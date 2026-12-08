@@ -1,0 +1,46 @@
+/* Sálvia — tokens de marca. Fonte única de cores e tipografia para site e e-books. */
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/fraunces-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/fraunces-latin-wght-italic.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Paleta principal */
+  --forest: #2F4A3A;      /* verde-escuro — texto de destaque, fundos fortes */
+  --forest-ink: #1E2F25;  /* texto principal */
+  --sage: #9CAF94;        /* verde-sálvia */
+  --sage-deep: #6F8A6A;   /* sálvia escuro — ícones, linhas de ação */
+  --sage-mist: #DDE5D7;   /* sálvia claro — fundos de quadros */
+  --beige: #EFE7DA;       /* bege */
+  --sand: #D8C7AC;        /* areia — apoio */
+  --clay: #A98C67;        /* argila — acento quente, preços */
+  --paper: #FAF8F3;       /* branco quente — fundo */
+  --white: #FFFFFF;
+  --mist: #E6E6E1;        /* cinza-claro */
+  --stone: #6B706B;       /* cinza de texto secundário */
+  --slate: #7E8F9A;       /* acento frio (Desafio de Hábitos) */
+
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --radius-s: 6px;
+  --radius-m: 14px;
+  --radius-l: 28px;
+}

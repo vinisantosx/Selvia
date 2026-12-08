@@ -1,0 +1,26 @@
+{
+  "name": "salvia-bem-estar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Marca digital de Pilates, alimentação e hábitos — landing page estática, e-books em PDF e integração com a Kiwify.",
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:ebooks && npm run mockups && npm run build:site",
+    "build:ebooks": "node --no-warnings scripts/build-ebooks.mjs",
+    "mockups": "node --no-warnings scripts/build-mockups.mjs",
+    "build:site": "node --no-warnings scripts/build-site.mjs",
+    "serve": "node scripts/serve.mjs",
+    "preview:pdf": "node scripts/preview-pdf.mjs",
+    "test": "node --test integrations/kiwify-webhook/test scripts/test"
+  },
+  "devDependencies": {
+    "@fontsource-variable/fraunces": "^5.1.0",
+    "@fontsource-variable/inter": "^5.1.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "puppeteer-core": "^23.10.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-08T11:42:05.705Z",
+  "products": {
+    "projeto-15-dias": {
+      "cover": "projeto-15-dias-cover.webp",
+      "coverPng": "projeto-15-dias-cover.png",
+      "pages": 88,
+      "samples": [
+        {
+          "file": "projeto-15-dias-p25.webp",
+          "page": 25,
+          "caption": "Dia 1 — exercícios com execução e respiração"
+        },
+        {
+          "file": "projeto-15-dias-p26.webp",
+          "page": 26,
+          "caption": "Dia 1 — alimentação, desafio e checklist"
+        },
+        {
+          "file": "projeto-15-dias-p66.webp",
+          "page": 66,
+          "caption": "Calendário de acompanhamento"
+        }
+      ]
+    },
+    "planejamento-alimentar-30-dias": {
+      "cover": "planejamento-alimentar-30-dias-cover.webp",
+      "coverPng": "planejamento-alimentar-30-dias-cover.png",
+      "pages": 44,
+      "samples": [
+        {
+          "file": "planejamento-alimentar-30-dias-p22.webp",
+          "page": 22,
+          "caption": "Receitas práticas"
+        },
+        {
+          "file": "planejamento-alimentar-30-dias-p16.webp",
+          "page": 16,
+          "caption": "Cardápio ilustrativo de 30 dias"
+        },
+        {
+          "file": "planejamento-alimentar-30-dias-p32.webp",
+          "page": 32,
+          "caption": "Lista de compras por categoria"
+        }
+      ]
+    },
+    "desafio-habitos-30-dias": {
+      "cover": "desafio-habitos-30-dias-cover.webp",
+      "coverPng": "desafio-habitos-30-dias-cover.png",
+      "pages": 44,
+      "samples": [
+        {
+          "file": "desafio-habitos-30-dias-p10.webp",
+          "page": 10,
+          "caption": "Um dia do desafio"
+        },
+        {
+          "file": "desafio-habitos-30-dias-p36.webp",
+          "page": 36,
+          "caption": "Rastreador de hábitos"
+        },
+        {
+          "file": "desafio-habitos-30-dias-p42.webp",
+          "page": 42,
+          "caption": "Plano de continuidade"
+        }
+      ]
+    },
+    "pilates-do-zero": {
+      "cover": "pilates-do-zero-cover.webp",
+      "coverPng": "pilates-do-zero-cover.png",
+      "pages": 48,
+      "samples": [
+        {
+          "file": "pilates-do-zero-p19.webp",
+          "page": 19,
+          "caption": "Ficha ilustrada de movimento"
+        },
+        {
+          "file": "pilates-do-zero-p33.webp",
+          "page": 33,
+          "caption": "Sequências introdutórias"
+        },
+        {
+          "file": "pilates-do-zero-p44.webp",
+          "page": 44,
+          "caption": "Glossário ilustrado"
+        }
+      ]
+    }
+  },
+  "kit": {
+    "cover": "kit-completo.webp",
+    "coverPng": "kit-completo.png"
+  }
+}

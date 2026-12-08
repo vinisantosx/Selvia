@@ -1,0 +1,39 @@
+{
+  "_comment": "Configuração central da marca e do site. Campos vazios ('') são preenchidos pelo responsável antes do lançamento — veja CHECKLIST_LANCAMENTO.md.",
+  "brand": {
+    "name": "Sálvia",
+    "nameAscii": "Salvia",
+    "tagline": "Movimento, mesa e rotina",
+    "descriptor": "Programas digitais de Pilates, alimentação e hábitos saudáveis",
+    "workingNameNote": "Nome de trabalho. 'Viva Bem' foi descartado por conflito com a plataforma VivaBem, do UOL. Verificar INPI e domínio antes do lançamento."
+  },
+  "site": {
+    "url": "",
+    "locale": "pt_BR",
+    "title": "Sálvia — Pilates, alimentação e hábitos para uma rotina mais leve",
+    "description": "Programas digitais práticos de Pilates para iniciantes, organização alimentar e hábitos saudáveis. Materiais em PDF para fazer em casa, no seu ritmo.",
+    "ogImage": "assets/og/og-image.png",
+    "themeColor": "#2F4A3A"
+  },
+  "business": {
+    "legalName": "",
+    "document": "",
+    "email": "",
+    "whatsapp": "",
+    "city": "",
+    "_note": "Razão social/nome do responsável e CNPJ/CPF aparecem no rodapé e nas políticas. Obrigatório pelo Código de Defesa do Consumidor (Decreto 7.962/2013) antes de vender."
+  },
+  "social": {
+    "instagram": "",
+    "tiktok": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "analytics": {
+    "_note": "Todos desligados por padrão. Cloudflare Web Analytics não usa cookies. GA4 e Meta Pixel só carregam após consentimento (LGPD).",
+    "cloudflareBeaconToken": "",
+    "ga4MeasurementId": "",
+    "metaPixelId": ""
+  },
+  "refundDays": 7
+}

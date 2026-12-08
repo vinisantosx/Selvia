@@ -1,0 +1,139 @@
+{
+  "_comment": "Fonte única dos produtos. Preços em centavos. checkoutUrl fica vazio até o responsável colar o link real do checkout Kiwify. status: 'draft' (não aparece), 'review' (aparece, botão desativado com 'Em breve'), 'published' (à venda).",
+  "currency": "BRL",
+  "products": [
+    {
+      "id": "projeto-15-dias",
+      "order": 1,
+      "status": "review",
+      "name": "Projeto 15 Dias",
+      "fullName": "Projeto 15 Dias — Movimento, Alimentação e Bem-Estar",
+      "subtitle": "Uma jornada prática para movimentar o corpo, melhorar seus hábitos alimentares e construir uma rotina mais saudável.",
+      "shortDescription": "O ponto de partida: 15 dias guiados com Pilates para iniciantes, orientação alimentar e um pequeno desafio de hábito por dia.",
+      "accent": "#6F8A6A",
+      "coverTone": "sage",
+      "priceCents": 2990,
+      "badge": "Comece por aqui",
+      "benefits": [
+        "Sessões curtas de Pilates no solo, de 15 a 30 minutos, com progressão em três fases",
+        "Orientação alimentar diária baseada no Guia Alimentar para a População Brasileira",
+        "Checklist, desafio de hábito e espaço para anotações em cada dia",
+        "Plano de continuidade para os 30 dias seguintes"
+      ],
+      "contents": [
+        "9 capítulos, do primeiro passo à continuidade",
+        "15 dias detalhados em 3 fases",
+        "Cardápio ilustrativo de 7 dias e lista de compras",
+        "Calendário, registro de hidratação e diário de disposição",
+        "5 bônus: lista de compras, calendário de hábitos, refeições rápidas, resumo dos movimentos e planejador semanal"
+      ],
+      "format": "E-book em PDF",
+      "pdf": "projeto-15-dias.pdf",
+      "cover": "assets/covers/projeto-15-dias.png",
+      "checkoutUrl": "",
+      "review": "Exercícios: profissional de Educação Física (CREF). Alimentação: nutricionista (CRN)."
+    },
+    {
+      "id": "planejamento-alimentar-30-dias",
+      "order": 2,
+      "status": "review",
+      "name": "Planejamento Alimentar",
+      "fullName": "Planejamento Alimentar — 30 Dias de Organização e Equilíbrio",
+      "subtitle": "Um guia para organizar suas refeições, variar o prato e planejar as compras da semana.",
+      "shortDescription": "Ideias de refeições para 30 dias, receitas simples com ingredientes brasileiros, lista de compras por categoria e planejadores.",
+      "accent": "#A98C67",
+      "coverTone": "sand",
+      "priceCents": 1990,
+      "badge": "",
+      "benefits": [
+        "Sugestões de café, almoço, lanche e jantar para 30 dias",
+        "Receitas práticas com ingredientes fáceis de achar no Brasil",
+        "Lista de compras organizada por categoria",
+        "Substituições e ideias para economizar e evitar desperdício"
+      ],
+      "contents": [
+        "7 capítulos",
+        "120 sugestões de refeições organizadas em 4 semanas e 2 dias",
+        "16 receitas práticas",
+        "Lista de compras por categoria",
+        "Planejador semanal e tabela de preparo antecipado"
+      ],
+      "format": "E-book em PDF",
+      "pdf": "planejamento-alimentar-30-dias.pdf",
+      "cover": "assets/covers/planejamento-alimentar-30-dias.png",
+      "checkoutUrl": "",
+      "review": "Nutricionista habilitado (CRN) — obrigatório antes da venda."
+    },
+    {
+      "id": "desafio-habitos-30-dias",
+      "order": 3,
+      "status": "review",
+      "name": "Desafio de Hábitos",
+      "fullName": "Desafio 30 Dias — Construindo uma Rotina Mais Saudável",
+      "subtitle": "Trinta pequenas ações de autocuidado, uma por dia, para criar consistência sem exageros.",
+      "shortDescription": "Uma tarefa curta por dia, em 4 semanas temáticas: organização, movimento e hidratação, alimentação e sono, continuidade.",
+      "accent": "#7E8F9A",
+      "coverTone": "mist",
+      "priceCents": 1490,
+      "badge": "",
+      "benefits": [
+        "Tarefas de 2 a 15 minutos, pensadas para a vida real",
+        "Explicação curta e dica prática em cada dia",
+        "Rastreador de hábitos, diário de evolução e planejador semanal",
+        "Avaliação inicial e final para enxergar o que mudou"
+      ],
+      "contents": [
+        "4 semanas temáticas",
+        "30 dias com tema, objetivo, tarefa, explicação, dica e checklist",
+        "Calendário de 30 dias e rastreador de hábitos",
+        "Avaliação inicial e final"
+      ],
+      "format": "E-book em PDF",
+      "pdf": "desafio-habitos-30-dias.pdf",
+      "cover": "assets/covers/desafio-habitos-30-dias.png",
+      "checkoutUrl": "",
+      "review": "Revisão editorial. Trechos sobre alimentação e movimento: nutricionista e profissional de Educação Física."
+    },
+    {
+      "id": "pilates-do-zero",
+      "order": 4,
+      "status": "review",
+      "name": "Pilates do Zero",
+      "fullName": "Pilates do Zero — Guia Prático para Começar em Casa",
+      "subtitle": "Fundamentos, movimentos básicos ilustrados e sequências introdutórias para praticar com segurança.",
+      "shortDescription": "Entenda os princípios do Pilates e aprenda 15 movimentos fundamentais de solo, com ilustrações, cuidados e adaptações.",
+      "accent": "#2F4A3A",
+      "coverTone": "forest",
+      "priceCents": 1990,
+      "badge": "",
+      "benefits": [
+        "Os princípios do método explicados de forma simples",
+        "15 movimentos fundamentais com posição inicial, execução, respiração e adaptações",
+        "Sequências de 10, 20 e 30 minutos com progressão",
+        "Erros comuns e como evitá-los"
+      ],
+      "contents": [
+        "6 capítulos",
+        "15 movimentos ilustrados",
+        "3 sequências introdutórias",
+        "Guia de erros comuns",
+        "Glossário ilustrado"
+      ],
+      "format": "E-book em PDF",
+      "pdf": "pilates-do-zero.pdf",
+      "cover": "assets/covers/pilates-do-zero.png",
+      "checkoutUrl": "",
+      "review": "Profissional de Educação Física habilitado (CREF) — obrigatório antes da venda."
+    }
+  ],
+  "kit": {
+    "id": "kit-completo",
+    "status": "review",
+    "name": "Kit Completo Sálvia",
+    "subtitle": "Os quatro programas juntos, para cuidar do movimento, da alimentação e dos hábitos.",
+    "priceCents": 4990,
+    "includes": ["projeto-15-dias", "planejamento-alimentar-30-dias", "desafio-habitos-30-dias", "pilates-do-zero"],
+    "cover": "assets/covers/kit-completo.png",
+    "checkoutUrl": ""
+  }
+}

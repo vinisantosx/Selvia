@@ -19,7 +19,7 @@ Marque cada item antes de publicar. Os itens com ⚠ são bloqueantes.
   - Mantenha assim: prescrição dietética é atividade privativa de nutricionista (Lei 8.234/1991).
   - Não copie trechos nem imagens do Guia Alimentar, cuja licença CC BY-NC-SA proíbe uso comercial: cite e escreva com suas palavras.
   - Revisão por nutricionista continua recomendada quando houver orçamento.
-- [ ] ⚠ **Profissional de Educação Física (CREF):** Pilates do Zero, Projeto 15 Dias (programa, doses, progressão, cuidados) e as partes de movimento do Desafio.
+- [ ] **Profissional de Educação Física (CREF) — recomendado, não bloqueante:** Pilates do Zero, Projeto 15 Dias (programa, doses, progressão, cuidados) e as partes de movimento do Desafio.
 - [ ] Após a revisão: ajustar `content/ebooks/*.mjs`, preencher `reviewNote` com nome e registro do revisor (se ele autorizar) e regerar os PDFs e mockups (`npm run build`).
 - [ ] Revisão ortográfica final de cada PDF.
 - [ ] Conferir que nenhum texto promete emagrecimento, cura ou resultado garantido.

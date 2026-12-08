@@ -15,7 +15,10 @@ export const SAFETY = [
 
 function legalPage(book) {
   const owner = site.business.legalName || "[RAZÃO SOCIAL OU NOME DO RESPONSÁVEL]";
-  const doc = site.business.documentType === "CNPJ" || String(site.business.document || "").replace(/D/g, "").length === 14 ? docLabel(site.business) : "";
+  // Só CNPJ vai para o PDF do comprador; CPF (mesmo mascarado) fica fora, por privacidade.
+  const isCnpj = site.business.documentType === "CNPJ" || (!site.business.documentType && String(site.business.document || "").replace(/\D/g, "").length === 14);
+  const doc = isCnpj ? docLabel(site.business) : "";
+  const email = site.business.email || "";
   return `<section class="legal">
   <div>${logoHtml({ name: BRAND, size: 26 })}</div>
   <div style="margin-top:8mm">
@@ -25,8 +28,9 @@ function legalPage(book) {
   </div>
   <div class="notice">
     ${box("Aviso importante", `<p>${DISCLAIMER}</p><ul>${SAFETY.map((s) => `<li>${s}</li>`).join("")}</ul>`, "care")}
-    <h4>Revisão técnica</h4>
+    <h4>Sobre o conteúdo</h4>
     <p>${book.reviewNote}</p>
+    ${email ? `<p><strong>Dúvidas e suporte:</strong> ${email}</p>` : ""}
     <h4>Direitos autorais</h4>
     <p>© ${YEAR} ${BRAND} — ${owner}${doc ? ` — ${doc}` : ""}. Todos os direitos reservados. Este arquivo é licenciado para uso pessoal do comprador. É proibido reproduzir, revender, compartilhar ou distribuir este material, no todo ou em parte, sem autorização por escrito (Lei nº 9.610/1998).</p>
     <p>Ilustrações originais ${BRAND}. Tipografia: Fraunces e Inter (SIL Open Font License).</p>

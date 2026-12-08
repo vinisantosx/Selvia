@@ -14,7 +14,7 @@ export default {
   kicker: "Guia para iniciantes",
   tone: "forest",
   coverNote: "Guia ilustrado",
-  reviewNote: "Conteúdo de exercícios a ser revisado por profissional de Educação Física habilitado (CREF) antes da comercialização. Nome e registro do revisor: [PREENCHER APÓS A REVISÃO].",
+  reviewNote: "Os movimentos são adaptações didáticas para iniciantes do repertório de solo do Pilates, com base nas referências citadas. Este guia não é prescrição individual de exercícios e não substitui a orientação de um profissional de Educação Física.",
   coverArt: `<div class="cover-art" style="bottom:4mm">${figure("ponte", { label: "Ilustração: ponte" })}</div>`,
   backText: "O melhor exercício é aquele que você consegue repetir com atenção, sem pressa e sem dor.",
   chapters: [
@@ -205,7 +205,7 @@ ${table(["Termo", "Significado"], [
       id: "referencias", num: "", title: "Referências", summary: "Fontes consultadas", plain: true,
       html: `<span class="kicker">Referências</span><h2>Fontes consultadas</h2>
 ${refs([REF.guiaAtividade, REF.whoPA, REF.pilates1945, REF.wells2012, REF.kloubec2010, REF.parq])}
-<p class="small muted">As descrições dos exercícios são adaptações didáticas para iniciantes do repertório de solo do método, elaboradas para este guia. Antes da comercialização, devem ser revisadas e validadas por profissional de Educação Física habilitado.</p>`,
+<p class="small muted">As descrições dos exercícios são adaptações didáticas para iniciantes do repertório de solo do método, elaboradas para este guia. Não substituem a orientação individual de um profissional de Educação Física.</p>`,
     },
   ],
 };

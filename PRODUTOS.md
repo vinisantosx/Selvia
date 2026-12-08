@@ -4,8 +4,8 @@ Fonte única: `config/products.json`. Preços em centavos; mudar ali atualiza o 
 
 | Produto | Preço | Páginas | Revisão obrigatória |
 |---|---|---|---|
-| Projeto 15 Dias — Movimento, Alimentação e Bem-Estar | R$ 29,90 | 88 | Educação Física (CREF); alimentação baseada em fontes oficiais |
-| Planejamento Alimentar — 30 Dias de Organização e Equilíbrio | R$ 19,90 | 49 | Conteúdo educativo baseado em fontes oficiais; CRN recomendado |
+| Projeto 15 Dias — Movimento, Alimentação e Bem-Estar | R$ 29,90 | 85 | Educação Física (CREF); alimentação baseada em fontes oficiais |
+| Planejamento Alimentar — 30 Dias de Organização e Equilíbrio | R$ 19,90 | 48 | Conteúdo educativo baseado em fontes oficiais; CRN recomendado |
 | Desafio 30 Dias — Construindo uma Rotina Mais Saudável | R$ 14,90 | 44 | Trechos de movimento: CREF |
 | Pilates do Zero — Guia Prático para Começar em Casa | R$ 19,90 | 48 | Educação Física (CREF) |
 | **Kit Completo Sálvia** (os 4) | **R$ 49,90** | — | — |

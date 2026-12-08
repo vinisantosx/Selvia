@@ -111,7 +111,7 @@ ${ol([
   "Monte sua lista de compras com o capítulo 5 e economize com as dicas do capítulo 6.",
   "Planeje cada semana nas tabelas do capítulo 7.",
 ])}
-<p class="small muted">As quantidades de cada refeição dependem da fome, da idade, da rotina e da saúde de cada pessoa, por isso não são indicadas aqui. Para orientação individual, procure um nutricionista.</p>`,
+`,
     },
     {
       id: "cap-1", num: "01", title: "Introdução à alimentação equilibrada", summary: "Fundamentos, nutrientes, fibras, hidratação e diversidade",

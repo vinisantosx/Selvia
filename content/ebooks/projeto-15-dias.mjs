@@ -240,7 +240,7 @@ export default {
   kicker: "Movimento · Alimentação · Bem-estar",
   tone: "sage",
   coverNote: "Programa guiado",
-  reviewNote: "Exercícios: revisão obrigatória por profissional de Educação Física (CREF). Alimentação: conteúdo educativo baseado em publicações oficiais (ver Referências); não é prescrição dietética nem orientação individual. Nome e registro do revisor de Educação Física: [PREENCHER APÓS A REVISÃO].",
+  reviewNote: "Exercícios: adaptações didáticas para iniciantes do repertório de solo do Pilates, com base nas referências citadas. Alimentação: conteúdo educativo baseado em publicações oficiais. Nenhuma das partes é prescrição individual; para orientação personalizada, procure um profissional de Educação Física ou um nutricionista.",
   coverArt: `<div class="cover-art">${figure("rotacao-joelhos", { label: "Ilustração" })}</div>`,
   backText: "Quinze dias não mudam uma vida. Mas podem ser o começo de uma rotina que muda.",
   chapters: [
@@ -275,7 +275,7 @@ ${ol([
 <p>No capítulo 7 você encontra o calendário dos 15 dias, o controle de hidratação, o registro de exercícios, o diário de disposição e a comparação entre antes e depois. Preencha a avaliação inicial agora e volte a ela no dia 15. Observe disposição, sono, facilidade nos movimentos e organização da rotina — mudanças que você sente no dia a dia.</p>
 ${box("Antes de começar", `<p>Se você tem alguma condição de saúde, está gestante, teve cirurgia recente, sente dores persistentes ou está há muito tempo sem se exercitar, converse com um profissional de saúde antes de iniciar o programa.</p>`, "care")}
 <h3>Preparação para começar</h3>
-${checklist(["Li os capítulos 2, 3 e 4", "Separei um espaço e um colchonete", "Defini o horário da prática", "Preenchi a avaliação inicial dos hábitos (capítulo 4)", "Avisei as pessoas da casa sobre meu horário"])}`,
+<div class="cols2 tight">${checklist(["Li os capítulos 2, 3 e 4", "Separei um espaço e um colchonete", "Defini o horário da prática", "Preenchi a avaliação inicial dos hábitos (capítulo 4)"])}</div>`,
     },
     {
       id: "cap-2", num: "02", title: "Entendendo o Pilates", summary: "História, princípios e os movimentos do programa",
@@ -421,8 +421,6 @@ ${table(["Base", "+ Proteína", "+ Vegetal", "Ideia"], [
   ["Cuscuz", "Ovo", "Tomate e cebola", "Café da manhã ou jantar rápido"],
   ["Macarrão", "Carne moída ou lentilha", "Molho de tomate e abobrinha", "Prato único"],
   ["Mandioca", "Frango desfiado", "Salada de folhas", "Almoço de domingo"],
-  ["Pão integral", "Ovo ou queijo branco", "Alface e tomate", "Lanche completo"],
-  ["Batata", "Peixe", "Brócolis", "Assado no forno"],
 ], "compact")}
 <h2 class="section">Lanches</h2>
 ${ul(["Fruta inteira ou picada", "Iogurte natural com fruta ou aveia", "Banana com pasta de amendoim", "Pipoca feita na panela", "Castanhas, amendoim ou mix de sementes", "Pão com ovo ou queijo", "Vitamina de fruta com leite", "Cenoura, pepino ou tomate-cereja em palitos"])}
@@ -508,11 +506,10 @@ ${field("Dias e horário do Pilates:")}${field("Atividade aeróbica que vou expe
       id: "bonus-1", num: "B1", title: "Bônus 1 · Lista de compras inteligente", summary: "Organizada por setor do mercado", plain: true,
       html: `<span class="kicker">Bônus 1</span><h2>Lista de compras inteligente</h2>
 <p>Organizada por setor do mercado para agilizar a compra. Marque o que precisa e acrescente o que quiser.</p>
-<div class="grid2">
+<div class="grid2 tight">
   <div><h4>Hortifrúti — frutas</h4>${checklist(["Banana", "Mamão", "Laranja ou tangerina", "Maçã", "Fruta da estação", "Limão"])}<h4>Hortifrúti — legumes e verduras</h4>${checklist(["Alface ou outras folhas", "Tomate", "Cenoura", "Abobrinha ou chuchu", "Abóbora", "Couve", "Cebola e alho", "Cheiro-verde"])}</div>
   <div><h4>Mercearia</h4>${checklist(["Arroz", "Feijão", "Lentilha ou grão-de-bico", "Aveia", "Flocão de milho (cuscuz)", "Macarrão", "Molho ou tomate pelado", "Sardinha em lata", "Azeite ou óleo", "Temperos secos"])}<h4>Proteínas e laticínios</h4>${checklist(["Ovos", "Frango", "Carne", "Peixe", "Leite", "Iogurte natural", "Queijo branco"])}</div>
-</div>
-<h4>Outros</h4>${lines(3)}`,
+</div>`,
     },
     {
       id: "bonus-2", num: "B2", title: "Bônus 2 · Calendário de hábitos", summary: "Um mês para marcar seus hábitos", plain: true,
@@ -559,7 +556,7 @@ ${table(["Dia", "Pilates / movimento", "Almoço", "Jantar"], ["Seg", "Ter", "Qua
       id: "referencias", num: "", title: "Referências", summary: "Fontes consultadas", plain: true,
       html: `<span class="kicker">Referências</span><h2>Fontes consultadas</h2>
 ${refs([REF.guiaAlimentar, REF.guiaAtividade, REF.whoPA, REF.whoDiet, REF.alimentosRegionais, REF.pilates1945, REF.wells2012, REF.kloubec2010, REF.lally2010, REF.parq])}
-<p class="small muted">Os exercícios são adaptações didáticas para iniciantes do repertório de solo do Pilates e devem ser revisados por profissional de Educação Física. As orientações alimentares seguem as recomendações gerais do Guia Alimentar para a População Brasileira e devem ser revisadas por nutricionista.</p>`,
+<p class="small muted">Os exercícios são adaptações didáticas para iniciantes do repertório de solo do Pilates. As orientações alimentares seguem as recomendações gerais do Guia Alimentar para a População Brasileira. Nenhuma delas substitui a orientação individual de um profissional de Educação Física ou de um nutricionista.</p>`,
     },
   ],
 };

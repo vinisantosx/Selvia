@@ -89,7 +89,7 @@ export default {
   tone: "mist",
   coverNote: "Desafio guiado",
   coverArt: cal,
-  reviewNote: "Trechos sobre atividade física: revisão por profissional de Educação Física (CREF). Alimentação: conteúdo educativo baseado em publicações oficiais (ver Referências); não é prescrição dietética nem orientação individual. Nome e registro do revisor de Educação Física: [PREENCHER APÓS A REVISÃO].",
+  reviewNote: "Os trechos sobre movimento e alimentação são conteúdo educativo, com base nas referências citadas e em publicações oficiais. Não são prescrição individual e não substituem a orientação de um profissional de Educação Física ou de um nutricionista.",
   backText: "Consistência não é fazer tudo todos os dias. É voltar, de novo e de novo, ao que faz bem.",
   chapters: [
     {

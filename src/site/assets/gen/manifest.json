@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-08T12:32:39.490Z",
+  "generatedAt": "2026-12-08T14:01:58.264Z",
   "products": {
     "projeto-15-dias": {
       "cover": "projeto-15-dias-cover.webp",
       "coverPng": "projeto-15-dias-cover.png",
-      "pages": 88,
+      "pages": 85,
       "samples": [
         {
-          "file": "projeto-15-dias-p25.webp",
-          "page": 25,
+          "file": "projeto-15-dias-p24.webp",
+          "page": 24,
           "caption": "Dia 1 — exercícios com execução e respiração"
         },
         {
-          "file": "projeto-15-dias-p26.webp",
-          "page": 26,
+          "file": "projeto-15-dias-p25.webp",
+          "page": 25,
           "caption": "Dia 1 — alimentação, desafio e checklist"
         },
         {
-          "file": "projeto-15-dias-p66.webp",
-          "page": 66,
+          "file": "projeto-15-dias-p64.webp",
+          "page": 64,
           "caption": "Calendário de acompanhamento"
         }
       ]
@@ -26,21 +26,21 @@
     "planejamento-alimentar-30-dias": {
       "cover": "planejamento-alimentar-30-dias-cover.webp",
       "coverPng": "planejamento-alimentar-30-dias-cover.png",
-      "pages": 49,
+      "pages": 48,
       "samples": [
         {
-          "file": "planejamento-alimentar-30-dias-p22.webp",
-          "page": 22,
+          "file": "planejamento-alimentar-30-dias-p21.webp",
+          "page": 21,
           "caption": "Receitas práticas"
         },
         {
-          "file": "planejamento-alimentar-30-dias-p16.webp",
-          "page": 16,
+          "file": "planejamento-alimentar-30-dias-p15.webp",
+          "page": 15,
           "caption": "Cardápio ilustrativo de 30 dias"
         },
         {
-          "file": "planejamento-alimentar-30-dias-p44.webp",
-          "page": 44,
+          "file": "planejamento-alimentar-30-dias-p43.webp",
+          "page": 43,
           "caption": "Bônus Detetive de rótulos"
         }
       ]

@@ -81,7 +81,7 @@ a { color: var(--forest); text-decoration: none; }
 .cover-illu { position: absolute; right: -6mm; bottom: 18mm; width: 110mm; z-index: 1; }
 
 /* ---------- Página de créditos / aviso ---------- */
-.legal { break-after: page; font-size: 7.6pt; line-height: 1.5; color: var(--stone); display: flex; flex-direction: column; min-height: 176mm; }
+.legal { break-after: page; font-size: 7.3pt; line-height: 1.45; color: var(--stone); display: flex; flex-direction: column; min-height: 176mm; }
 .legal .notice { margin-top: auto; }
 .legal h4 { color: var(--forest); }
 
@@ -261,6 +261,8 @@ table.menu td { padding: 1.3mm 1.4mm; line-height: 1.32; }
 .recipe ul, .recipe ol { margin-bottom: 1mm; }
 .recipe-tip { background: var(--paper); border-radius: 2mm; padding: 1.8mm 2.5mm; margin: 1.5mm 0 0; }
 .tight .checklist li { padding: .7mm 0; }
+.cols2 .checklist { columns: 2; column-gap: 6mm; }
+.cols2 .checklist li { break-inside: avoid; }
 .tight h4 { margin-top: 2.5mm; }
 /* Desafio de hábitos: dois dias por página */
 .hday { break-inside: avoid; padding-bottom: 4mm; margin-bottom: 5mm; border-bottom: .4mm solid var(--mist); font-size: 8.4pt; line-height: 1.45; }

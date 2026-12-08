@@ -1,4 +1,8 @@
 {
+  "_checkoutHostsNote": "Domínios aceitos em checkoutUrl (o build recusa outros). Kiwify: pay.kiwify.com.br. Se trocar de plataforma, ajuste aqui.",
+  "checkoutHosts": [
+    "pay.kiwify.com.br"
+  ],
   "_comment": "Fonte única dos produtos. Preços em centavos. checkoutUrl fica vazio até o responsável colar o link real do checkout Kiwify. status: 'draft' (não aparece), 'review' (aparece, botão desativado com 'Em breve'), 'published' (à venda).",
   "currency": "BRL",
   "products": [

@@ -16,11 +16,11 @@
     "themeColor": "#2F4A3A"
   },
   "business": {
-    "legalName": "",
-    "documentType": "",
-    "document": "",
+    "legalName": "Vinícius Santos",
+    "documentType": "CPF",
+    "document": "***.349.***-**",
     "address": "",
-    "email": "",
+    "email": "bemestarsalvia@gmail.com",
     "whatsapp": "",
     "city": "",
     "_note": "Decreto 7.962/2013, art. 2º: nome, CPF ou CNPJ e endereço físico e eletrônico do fornecedor, em local de destaque. Sem CNPJ: legalName = seu nome completo, documentType = \"CPF\", document = seu CPF. O CPF aparece no site e nas políticas, mas não nos PDFs. address: endereço completo (ou caixa postal/endereço comercial). Veja CHECKLIST_LANCAMENTO.md."

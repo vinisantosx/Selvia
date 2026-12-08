@@ -44,7 +44,14 @@ npx wrangler pages deploy dist --project-name salvia
 
 **Opção B — integração com GitHub:** envie o projeto a um repositório **dedicado** (sem `private/`, que já está no `.gitignore`) e conecte em *Pages → Connect to Git*. Build command: `npm run build:site`; output: `dist`; variável `NODE_VERSION=20`. As imagens em `src/site/assets/gen/` precisam estar no repositório, porque o build da Cloudflare não tem Chrome para regerá-las.
 
-O arquivo `dist/_headers` já aplica CSP, HSTS, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy` e cache longo para fontes e imagens.
+O arquivo `dist/_headers` já aplica CSP, HSTS, `X-Frame-Options`, `Cross-Origin-Opener-Policy`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy` e cache longo para fontes e imagens. A CSP só libera Google, Meta e Cloudflare Analytics quando o ID de cada um estiver preenchido em `config/site.json`. Por isso, **rode o build e publique de novo sempre que ativar um analytics**.
+
+## Segurança das contas (o maior risco)
+- Verificação em duas etapas, por app e não SMS, no e-mail da marca, Cloudflare, Kiwify, registrador do domínio e redes sociais.
+- Senha única por serviço, guardada num gerenciador de senhas; códigos de recuperação guardados fora do computador.
+- No registrador: renovação automática, bloqueio de transferência e DNSSEC.
+- Com domínio próprio: registros SPF, DKIM e DMARC, para que ninguém envie e-mail falso em nome da marca.
+- Repositório no GitHub sempre **privado**; tokens apenas como segredos do Cloudflare (`wrangler secret put`).
 
 ## 3. Domínio
 

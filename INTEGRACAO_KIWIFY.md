@@ -44,7 +44,9 @@ Para cada produto, copie o link de checkout da Kiwify e edite `config/products.j
 }
 ```
 
-O kit fica em `"kit"`, com os mesmos dois campos. Depois:
+O kit fica em `"kit"`, com os mesmos dois campos.
+
+**Proteção:** o build só aceita links cujo domínio esteja em `checkoutHosts`, no topo do mesmo arquivo. O padrão é `pay.kiwify.com.br`. Um link com outro domínio, usuário/senha ou porta faz o build falhar. Confira no painel se os seus links usam mesmo esse domínio; se trocar de plataforma (Hotmart, Eduzz), adicione o domínio dela ali. Depois:
 
 ```powershell
 npm run build:site

@@ -18,11 +18,19 @@ const manifest = JSON.parse(fs.readFileSync(manifestFile, "utf8"));
 
 // ---------- validação da configuração ----------
 const errors = [];
+// Só aceita links de checkout destes domínios (evita link trocado, digitado errado ou de terceiros).
+const checkoutHosts = Array.isArray(catalog.checkoutHosts) ? catalog.checkoutHosts : [];
 const ids = new Set(catalog.products.map((p) => p.id));
 for (const p of [...catalog.products, catalog.kit]) {
   if (!Number.isInteger(p.priceCents) || p.priceCents <= 0) errors.push(`${p.id}: priceCents inválido`);
   if (!["draft", "review", "published"].includes(p.status)) errors.push(`${p.id}: status inválido`);
-  if (p.checkoutUrl && !/^https:\/\/[^\s]+$/.test(p.checkoutUrl)) errors.push(`${p.id}: checkoutUrl deve começar com https://`);
+  if (p.checkoutUrl) {
+    let u = null;
+    try { u = new URL(p.checkoutUrl); } catch {}
+    if (!u || u.protocol !== "https:" || /\s/.test(p.checkoutUrl)) errors.push(`${p.id}: checkoutUrl deve ser uma URL https:// válida`);
+    else if (u.username || u.password || u.port) errors.push(`${p.id}: checkoutUrl não pode conter usuário, senha ou porta`);
+    else if (!checkoutHosts.includes(u.hostname)) errors.push(`${p.id}: domínio ${u.hostname} não está em checkoutHosts (${checkoutHosts.join(", ") || "lista vazia"})`);
+  }
   if (p.status === "published" && !p.checkoutUrl) errors.push(`${p.id}: publicado sem checkoutUrl`);
 }
 for (const id of catalog.kit.includes) if (!ids.has(id)) errors.push(`kit: produto inexistente ${id}`);
@@ -61,13 +69,17 @@ if (base) fs.writeFileSync(path.join(DIST, "sitemap.xml"), `<?xml version="1.0" 
 
 // Cabeçalhos de segurança e cache (Cloudflare Pages lê o arquivo _headers).
 const inline = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => `'sha256-${crypto.createHash("sha256").update(m[1]).digest("base64")}'`);
+// Só libera domínios de analytics que estiverem de fato configurados em site.analytics.
+const an = site.analytics || {};
+const ga = !!an.ga4MeasurementId, meta = !!an.metaPixelId, cf = !!an.cloudflareBeaconToken;
+const src = (...xs) => xs.filter(Boolean).join(" ");
 const csp = [
   "default-src 'self'",
-  `script-src 'self' ${inline.join(" ")} https://www.googletagmanager.com https://connect.facebook.net https://static.cloudflareinsights.com`,
+  src("script-src 'self'", ...inline, ga && "https://www.googletagmanager.com", meta && "https://connect.facebook.net", cf && "https://static.cloudflareinsights.com"),
   "style-src 'self'",
-  "img-src 'self' data: https://www.facebook.com https://www.google-analytics.com",
+  src("img-src 'self' data:", meta && "https://www.facebook.com", ga && "https://www.google-analytics.com"),
   "font-src 'self'",
-  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.facebook.com https://cloudflareinsights.com",
+  src("connect-src 'self'", ga && "https://*.google-analytics.com https://*.analytics.google.com", meta && "https://www.facebook.com", cf && "https://cloudflareinsights.com"),
   "frame-ancestors 'none'", "base-uri 'self'", "form-action 'self'", "object-src 'none'",
 ].join("; ");
 fs.writeFileSync(path.join(DIST, "_headers"), `/*
@@ -77,6 +89,7 @@ fs.writeFileSync(path.join(DIST, "_headers"), `/*
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
   Strict-Transport-Security: max-age=31536000
   X-Frame-Options: DENY
+  Cross-Origin-Opener-Policy: same-origin
 
 /assets/*
   Cache-Control: public, max-age=86400

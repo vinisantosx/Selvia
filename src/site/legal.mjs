@@ -10,14 +10,12 @@ function shell(site, title, body) {
 <title>${title} — ${esc(site.brand.name)}</title><meta name="robots" content="noindex, follow"><link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/styles.css"></head>
 <body><main class="legal-page"><a href="./" aria-label="Voltar ao início">${logoHtml({ name: site.brand.name, size: 28 })}</a>
 <h1>${title}</h1><p class="updated">Última atualização: ${UPDATED}</p>
-<p class="note">Modelo preparado para revisão jurídica antes da publicação. Campos entre colchetes devem ser preenchidos em <code>config/site.json</code>.</p>
 ${body.replaceAll("{OWNER}", esc(owner)).replaceAll("{DOC}", esc(docLabel(b))).replaceAll("{EMAIL}", esc(b.email || "[E-MAIL DE CONTATO]")).replaceAll("{BRAND}", esc(site.brand.name)).replaceAll("{DAYS}", String(site.refundDays))}
 <p><a href="./">← Voltar para a página inicial</a></p></main></body></html>`;
 }
 
 export const legalPages = (site) => ({
   "privacidade.html": shell(site, "Política de privacidade", `
-<p>Esta política explica como {BRAND} ({OWNER}, {DOC}) trata dados pessoais neste site, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
 <h2>1. Dados que coletamos</h2>
 <p><strong>Neste site:</strong> não há formulários de cadastro. Podemos registrar dados de navegação agregados (páginas visitadas, origem da visita, cliques em botões) para entender o desempenho do site.</p>
 <p><strong>Na compra:</strong> o pagamento e o cadastro do comprador são feitos na plataforma Kiwify, que trata os dados informados no checkout (nome, e-mail, CPF, dados de pagamento) conforme a sua própria política de privacidade. Recebemos da Kiwify os dados necessários para identificar a compra e liberar o acesso aos materiais.</p>

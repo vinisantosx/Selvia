@@ -18,6 +18,7 @@ const build = (out, cfg) => spawnSync(process.execPath, ["--no-warnings", "scrip
 
 // Configuração de teste: todos publicados com URLs fictícias SOMENTE para o teste (não são links reais).
 const fixture = structuredClone(catalog);
+fixture.checkoutHosts = ["checkout.example.test"]; // domínio fictício, só para o teste
 for (const p of [...fixture.products, fixture.kit]) { p.status = "published"; p.checkoutUrl = `https://checkout.example.test/${p.id}`; }
 const fixtureFile = path.join(tmp, "products.test.json");
 fs.writeFileSync(fixtureFile, JSON.stringify(fixture));
@@ -55,6 +56,24 @@ test("config inválida (http, publicado sem link) é recusada", () => {
   assert.equal(r.status, 1);
   assert.match(r.stderr, /https/);
   assert.match(r.stderr, /publicado sem checkoutUrl/);
+});
+
+test("checkout só aceita domínios de checkoutHosts, sem credenciais nem porta", () => {
+  for (const url of ["https://pagamento-falso.test/x", "https://user:senha@checkout.example.test/x", "https://checkout.example.test:8443/x", "https://checkout.example.test.golpe.test/x"]) {
+    const bad = structuredClone(fixture); bad.products[0].checkoutUrl = url;
+    const f = path.join(tmp, "host.json"); fs.writeFileSync(f, JSON.stringify(bad));
+    const r = build(path.join(tmp, "host"), f);
+    assert.equal(r.status, 1, url);
+    assert.match(r.stderr, /checkoutHosts|usuário, senha ou porta/, url);
+  }
+});
+
+test("_headers: COOP presente e CSP sem domínios de analytics não configurados", () => {
+  const out = path.join(tmp, "default");
+  const h = fs.readFileSync(path.join(out, "_headers"), "utf8");
+  assert.match(h, /Cross-Origin-Opener-Policy: same-origin/);
+  assert.match(h, /frame-ancestors .none./);
+  for (const d of ["googletagmanager", "facebook", "cloudflareinsights", "google-analytics"]) assert.doesNotMatch(h, new RegExp(d), d);
 });
 
 test("com links configurados: cada botão vai ao checkout certo, com UTM e evento de checkout", async () => {

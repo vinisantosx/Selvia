@@ -90,7 +90,7 @@ export default {
   tone: "sand",
   coverNote: "Guia de organização alimentar",
   coverArt: plate,
-  reviewNote: "Revisão obrigatória por nutricionista habilitado (CRN) antes da comercialização. Nome e registro do revisor: [PREENCHER APÓS A REVISÃO].",
+  reviewNote: "Conteúdo educativo elaborado a partir de publicações públicas do Ministério da Saúde e de normas da ANVISA (ver Referências), com redação própria. Não é prescrição dietética, atividade privativa de nutricionista (Lei nº 8.234/1991), e não substitui orientação individual.",
   backText: "Comer bem é, antes de tudo, comer comida de verdade — com planejamento, prazer e companhia.",
   chapters: [
     {
@@ -250,10 +250,45 @@ ${grid(["Planejei as refeições", "Frutas no dia", "Legumes no almoço/jantar",
 <h4>O que funcionou nesta semana</h4>${lines(3)}<h4>O que vou ajustar</h4>${lines(3)}</section>`,
     },
     {
+      id: "detetive", num: "B", title: "Bônus — Detetive de rótulos", summary: "A lupa da ANVISA, a lista de ingredientes e o teste de 30 segundos",
+      intro: "O rótulo conta a história do alimento. Depois deste capítulo, você vai ler uma embalagem em 30 segundos.",
+      html: `<h2 class="section-flow">Por que virar detetive</h2>
+<p>O <em>Guia Alimentar para a População Brasileira</em> organiza os alimentos pelo <strong>grau de processamento</strong>: in natura ou minimamente processados, ingredientes culinários, processados e ultraprocessados. Arroz, feijão, frutas e ovos não precisam de rótulo para contar sua história. Já os produtos embalados escondem pistas na embalagem — e a lei obriga que algumas delas fiquem bem à vista.</p>
+${box("Curiosidade", "<p>Desde a nova regra de rotulagem da ANVISA (RDC nº 429/2020 e IN nº 75/2020), muitos produtos passaram a exibir na frente da embalagem um selo com uma <strong>lupa</strong>. Pouca gente sabe exatamente o que ele significa — e o que ele <em>não</em> diz.</p>", "tip")}
+<h2 class="section-flow">Pista 1 — A lupa</h2>
+<div class="lupa-row">${["AÇÚCAR ADICIONADO", "GORDURA SATURADA", "SÓDIO"].map((n) => `<div class="lupa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M14.5 14.5 20 20" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>ALTO EM<br>${n}</span></div>`).join("")}</div>
+<p class="small muted">Representação simplificada, para fins didáticos.</p>
+<p>A lupa aparece quando o produto atinge ou passa destes limites, definidos no Anexo XV da IN nº 75/2020:</p>
+${table(["Nutriente", "Alimentos sólidos ou semissólidos", "Alimentos líquidos"], [
+  ["Açúcares adicionados", "15 g ou mais em 100 g", "7,5 g ou mais em 100 ml"],
+  ["Gorduras saturadas", "6 g ou mais em 100 g", "3 g ou mais em 100 ml"],
+  ["Sódio", "600 mg ou mais em 100 g", "300 mg ou mais em 100 ml"],
+], "compact")}
+${box("O que a lupa não diz", `<ul><li><strong>Sem lupa não quer dizer saudável.</strong> Ela só avalia três nutrientes. Um produto pode não ter lupa e ainda assim ser ultraprocessado.</li><li><strong>Adoçante não acende a lupa de açúcar.</strong> A regra trata de açúcares <em>adicionados</em>; adoçantes não entram nessa conta.</li><li><strong>Frutas, hortaliças, cereais e outros alimentos básicos</strong> estão na lista do Anexo XVI, que proíbe a lupa nesses itens.</li></ul>`, "care")}
+<h2 class="section-flow">Pista 2 — A lista de ingredientes</h2>
+<p>Os ingredientes aparecem em <strong>ordem decrescente de quantidade</strong>: o primeiro é o que existe em maior proporção. Três perguntas rápidas:</p>
+${ol([
+  "<strong>Qual é o primeiro ingrediente?</strong> Em um \"pão integral\", ele é farinha integral ou farinha de trigo comum?",
+  "<strong>Quantos ingredientes há?</strong> Listas longas costumam indicar formulações industriais.",
+  "<strong>Eu usaria esses ingredientes na minha cozinha?</strong> O Guia Alimentar aponta que nomes pouco familiares e que não usamos ao cozinhar — como aromatizantes, realçadores de sabor e emulsificantes — são um sinal típico de ultraprocessados.",
+])}
+<div class="keep"><h3>Os apelidos do açúcar</h3>
+<p>Na lista de ingredientes, o açúcar pode aparecer com outros nomes. Alguns comuns:</p>
+<div class="grid3">${["Xarope de glicose", "Xarope de milho", "Açúcar invertido", "Maltodextrina", "Dextrose", "Frutose", "Glucose de milho", "Açúcar mascavo / demerara", "Mel e melado"].map((x) => `<div class="tag">${x}</div>`).join("")}</div></div>
+<h2 class="section-flow">Pista 3 — A tabela por 100 g</h2>
+<p>A tabela nutricional traz os valores <strong>por porção</strong> e também <strong>por 100 g ou 100 ml</strong>. Para comparar dois produtos parecidos — dois iogurtes, dois molhos —, use sempre a coluna de 100 g ou 100 ml: as porções mudam de marca para marca, os 100 g não.</p>
+<div class="keep"><h2 class="section-flow">Missão na despensa</h2>
+<p>Escolha cinco produtos embalados da sua casa e investigue. Não é para jogar nada fora nem para sentir culpa: é para escolher melhor na próxima compra.</p>
+${table(["Produto", "Tem lupa? Qual?", "1º ingrediente", "Nº de ingredientes", "Grupo (Guia)"], [1, 2, 3, 4, 5].map(() => ["", "", "", "", ""]), "write")}</div>
+<div class="keep"><h3>Teste de 30 segundos no mercado</h3>
+${checklist(["Olhei a frente da embalagem: tem lupa?", "Li o primeiro ingrediente.", "Contei os ingredientes por cima.", "Procurei apelidos do açúcar.", "Comparei com outra marca pela coluna de 100 g.", "Me perguntei: existe uma versão in natura ou feita em casa?"])}
+<p class="small muted">Fontes: RDC nº 429/2020 e IN nº 75/2020 (ANVISA); Guia Alimentar para a População Brasileira (2014). Redação própria, com finalidade educativa.</p></div>`,
+    },
+    {
       id: "referencias", num: "", title: "Referências", summary: "Fontes consultadas", plain: true,
       html: `<span class="kicker">Referências</span><h2>Fontes consultadas</h2>
-${refs([REF.guiaAlimentar, REF.alimentosRegionais, REF.whoDiet, REF.taco])}
-<p class="small muted">As sugestões de refeições e as receitas foram elaboradas para fins educativos, com base nas recomendações gerais do Guia Alimentar para a População Brasileira. Antes da comercialização, todo o conteúdo deve ser revisado por nutricionista habilitado.</p>`,
+${refs([REF.guiaAlimentar, REF.alimentosRegionais, REF.cozinhaFLV, REF.desmistificando, REF.rdc429, REF.in75, REF.whoDiet, REF.taco])}
+<p class="small muted">As sugestões de refeições e as receitas foram elaboradas para fins educativos, com base nas recomendações gerais do Guia Alimentar para a População Brasileira e das demais publicações acima, com redação própria (sem reprodução de trechos). As publicações do Ministério da Saúde citadas são de acesso gratuito na Biblioteca Virtual em Saúde (bvsms.saude.gov.br). Este material não é prescrição dietética nem orientação individual.</p>`,
     },
   ],
 };

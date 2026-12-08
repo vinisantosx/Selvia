@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:42:05.705Z",
+  "generatedAt": "2026-12-08T12:32:39.490Z",
   "products": {
     "projeto-15-dias": {
       "cover": "projeto-15-dias-cover.webp",
@@ -26,7 +26,7 @@
     "planejamento-alimentar-30-dias": {
       "cover": "planejamento-alimentar-30-dias-cover.webp",
       "coverPng": "planejamento-alimentar-30-dias-cover.png",
-      "pages": 44,
+      "pages": 49,
       "samples": [
         {
           "file": "planejamento-alimentar-30-dias-p22.webp",
@@ -39,9 +39,9 @@
           "caption": "Cardápio ilustrativo de 30 dias"
         },
         {
-          "file": "planejamento-alimentar-30-dias-p32.webp",
-          "page": 32,
-          "caption": "Lista de compras por categoria"
+          "file": "planejamento-alimentar-30-dias-p44.webp",
+          "page": 44,
+          "caption": "Bônus Detetive de rótulos"
         }
       ]
     },

@@ -31,7 +31,7 @@
       "pdf": "projeto-15-dias.pdf",
       "cover": "assets/covers/projeto-15-dias.png",
       "checkoutUrl": "",
-      "review": "Exercícios: profissional de Educação Física (CREF). Alimentação: nutricionista (CRN)."
+      "review": "Exercícios: profissional de Educação Física (CREF). Alimentação: conteúdo educativo baseado em publicações oficiais."
     },
     {
       "id": "planejamento-alimentar-30-dias",
@@ -44,25 +44,25 @@
       "accent": "#A98C67",
       "coverTone": "sand",
       "priceCents": 1990,
-      "badge": "",
+      "badge": "Inclui Detetive de Rótulos",
       "benefits": [
         "Sugestões de café, almoço, lanche e jantar para 30 dias",
         "Receitas práticas com ingredientes fáceis de achar no Brasil",
-        "Lista de compras organizada por categoria",
-        "Substituições e ideias para economizar e evitar desperdício"
+        "Bônus Detetive de Rótulos: o que a lupa preta da embalagem diz — e o que ela não diz",
+        "Lista de compras, substituições e ideias para economizar"
       ],
       "contents": [
-        "7 capítulos",
+        "7 capítulos + bônus Detetive de Rótulos",
         "120 sugestões de refeições organizadas em 4 semanas e 2 dias",
         "16 receitas práticas",
-        "Lista de compras por categoria",
-        "Planejador semanal e tabela de preparo antecipado"
+        "Teste de 30 segundos para ler embalagens no mercado",
+        "Lista de compras e planejador semanal"
       ],
       "format": "E-book em PDF",
       "pdf": "planejamento-alimentar-30-dias.pdf",
       "cover": "assets/covers/planejamento-alimentar-30-dias.png",
       "checkoutUrl": "",
-      "review": "Nutricionista habilitado (CRN) — obrigatório antes da venda."
+      "review": "Conteúdo educativo baseado em publicações oficiais (Ministério da Saúde, ANVISA). Revisão por nutricionista recomendada, não obrigatória para conteúdo educativo geral."
     },
     {
       "id": "desafio-habitos-30-dias",
@@ -92,7 +92,7 @@
       "pdf": "desafio-habitos-30-dias.pdf",
       "cover": "assets/covers/desafio-habitos-30-dias.png",
       "checkoutUrl": "",
-      "review": "Revisão editorial. Trechos sobre alimentação e movimento: nutricionista e profissional de Educação Física."
+      "review": "Movimento: profissional de Educação Física (CREF). Alimentação: conteúdo educativo baseado em publicações oficiais."
     },
     {
       "id": "pilates-do-zero",
@@ -132,7 +132,12 @@
     "name": "Kit Completo Sálvia",
     "subtitle": "Os quatro programas juntos, para cuidar do movimento, da alimentação e dos hábitos.",
     "priceCents": 4990,
-    "includes": ["projeto-15-dias", "planejamento-alimentar-30-dias", "desafio-habitos-30-dias", "pilates-do-zero"],
+    "includes": [
+      "projeto-15-dias",
+      "planejamento-alimentar-30-dias",
+      "desafio-habitos-30-dias",
+      "pilates-do-zero"
+    ],
     "cover": "assets/covers/kit-completo.png",
     "checkoutUrl": ""
   }

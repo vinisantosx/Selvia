@@ -16,7 +16,7 @@
 | Item | Estado |
 |---|---|
 | Identidade (tokens, fontes, logo, ilustrações) + `docs/IDENTIDADE.md` | ✅ |
-| E-books em `private/ebooks/`: Projeto 15 Dias 88 p. · Planejamento 44 p. · Desafio 44 p. · Pilates do Zero 48 p. | ✅ aguardam revisão CRN/CREF |
+| E-books em `private/ebooks/`: Projeto 15 Dias 88 p. · Planejamento 49 p. (com bônus Detetive de Rótulos) · Desafio 44 p. · Pilates do Zero 48 p. | ✅ aguardam revisão CREF; alimentação baseada em fontes oficiais (CRN recomendado) |
 | Mockups/capas/OG (`src/site/assets/gen/`) com páginas reais | ✅ |
 | Landing page (`dist/`), SEO, OG, UTM, eventos, consentimento LGPD, páginas legais | ✅ links de checkout vazios ("Em breve") |
 | Webhook Kiwify (Worker + D1) | ✅ código e testes; não publicado |
@@ -29,3 +29,11 @@ Ver `CHECKLIST_LANCAMENTO.md`: INPI/domínio, dados do negócio, revisões CRN/C
 ## Comandos
 - `npm install` · `npm run build` · `npm run build:ebooks` (ou `node scripts/build-ebooks.mjs <id>`) · `npm run mockups` · `npm run build:site` · `npm run serve` · `npm test`
 - Revisão visual: `node scripts/preview-pdf.mjs private/ebooks/<id>.pdf saida.png 1 40 10`
+
+## Rodada 2 (08/12/2026)
+- Fotos de perfil: `brand/social/` (`npm run social`); bios, @ sugeridos e plano de e-mail em `docs/REDES_SOCIAIS.md`.
+- Alimentação: referências oficiais adicionadas (MS 2016 ×2, ANVISA RDC 429/2020 e IN 75/2020); avisos de revisão CRN trocados por "conteúdo educativo, não é prescrição (Lei 8.234/1991)". Guia Alimentar é CC BY-NC-SA: citar e parafrasear, nunca copiar.
+- Diferencial: bônus "Detetive de Rótulos" no Planejamento Alimentar (limites do Anexo XV conferidos no PDF oficial da IN 75/2020); amostra no site + selo no card.
+- Rodapé: `business.documentType` / `address` + `docLabel()`; CPF não vai para os PDFs; aviso no build se houver venda sem dados do fornecedor.
+- Corrigido: ilustração da capa do Projeto 15 Dias vazava para a página 2 (`.cover` box-sizing + bottom 4mm).
+- Pagamento: Kiwify mantida (aceita CPF segundo fontes secundárias; confirmar no cadastro). Alternativas: Hotmart, Eduzz.

@@ -89,7 +89,7 @@ export default {
   tone: "mist",
   coverNote: "Desafio guiado",
   coverArt: cal,
-  reviewNote: "Revisão editorial. Trechos sobre alimentação e atividade física: revisão por nutricionista (CRN) e profissional de Educação Física (CREF). Nomes e registros dos revisores: [PREENCHER APÓS A REVISÃO].",
+  reviewNote: "Trechos sobre atividade física: revisão por profissional de Educação Física (CREF). Alimentação: conteúdo educativo baseado em publicações oficiais (ver Referências); não é prescrição dietética nem orientação individual. Nome e registro do revisor de Educação Física: [PREENCHER APÓS A REVISÃO].",
   backText: "Consistência não é fazer tudo todos os dias. É voltar, de novo e de novo, ao que faz bem.",
   chapters: [
     {

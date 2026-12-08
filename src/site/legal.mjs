@@ -1,5 +1,5 @@
 // Páginas legais. São modelos: devem ser revisados por profissional de Direito antes da publicação.
-import { logoHtml, escapeHtml as esc } from "../shared/brand.mjs";
+import { logoHtml, docLabel, escapeHtml as esc } from "../shared/brand.mjs";
 
 const UPDATED = "8 de dezembro de 2026";
 
@@ -11,7 +11,7 @@ function shell(site, title, body) {
 <body><main class="legal-page"><a href="./" aria-label="Voltar ao início">${logoHtml({ name: site.brand.name, size: 28 })}</a>
 <h1>${title}</h1><p class="updated">Última atualização: ${UPDATED}</p>
 <p class="note">Modelo preparado para revisão jurídica antes da publicação. Campos entre colchetes devem ser preenchidos em <code>config/site.json</code>.</p>
-${body.replaceAll("{OWNER}", esc(owner)).replaceAll("{DOC}", esc(b.document || "[CNPJ/CPF]")).replaceAll("{EMAIL}", esc(b.email || "[E-MAIL DE CONTATO]")).replaceAll("{BRAND}", esc(site.brand.name)).replaceAll("{DAYS}", String(site.refundDays))}
+${body.replaceAll("{OWNER}", esc(owner)).replaceAll("{DOC}", esc(docLabel(b))).replaceAll("{EMAIL}", esc(b.email || "[E-MAIL DE CONTATO]")).replaceAll("{BRAND}", esc(site.brand.name)).replaceAll("{DAYS}", String(site.refundDays))}
 <p><a href="./">← Voltar para a página inicial</a></p></main></body></html>`;
 }
 

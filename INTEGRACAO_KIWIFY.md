@@ -2,6 +2,17 @@
 
 O site **não** processa pagamento nem entrega arquivos. Ele leva o visitante ao checkout da Kiwify. A Kiwify cobra, emite o acesso e entrega os PDFs na **área de membros** (acesso autenticado). Nenhum link de pagamento foi inventado: todos os `checkoutUrl` estão vazios e os botões mostram "Em breve" até você configurá-los.
 
+## 0. Conta: dá para começar sem CNPJ
+
+Segundo materiais publicados sobre a plataforma, a Kiwify aceita cadastro com **CPF**, desde que a conta bancária de saque esteja no mesmo CPF. Confirme no cadastro, porque eu não acessei o painel.
+- A conta e os dados bancários são criados por você. Eu não crio contas nem preencho documentos.
+- Vendendo como pessoa física, a renda é declarada no seu CPF (carnê-leão). Confirme com um contador.
+- Depois de abrir um CNPJ, é possível trocar o titular nas plataformas.
+
+**Por que a Kiwify é o "gateway" deste projeto:** ela cobra (Pix, cartão, boleto), emite o acesso e entrega o PDF em área protegida. Um gateway puro (Mercado Pago, Stripe, PagSeguro) só cobra. A entrega segura dos PDFs teria de ser construída e mantida por nós, com servidor, links temporários e reenvio de acesso. Isso dá mais custo e mais risco, sem vantagem nesta fase.
+
+**Alternativas equivalentes** (também aceitam produtor com CPF; confira taxas e regras atuais em cada site): Hotmart e Eduzz. O site funciona com qualquer uma: basta colar o link de checkout em `checkoutUrl`. Os dados de UTM continuam sendo anexados ao link. O webhook deste projeto, porém, é específico da Kiwify.
+
 ## 1. Criar os produtos (feito por você no painel da Kiwify)
 
 Crie **5 produtos** do tipo e-book/área de membros:

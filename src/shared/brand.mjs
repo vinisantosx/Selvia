@@ -22,3 +22,12 @@ export const formatBRL = (cents) =>
 
 export const escapeHtml = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+/** Identificação do fornecedor (Decreto 7.962/2013, art. 2º, I): "CPF 000…" ou "CNPJ 00…".
+ *  Sem CNPJ, a pessoa física informa o CPF. Tipo deduzido pelo nº de dígitos quando documentType não vier. */
+export function docLabel(b = {}) {
+  const doc = String(b.document || "").trim();
+  if (!doc) return "[CPF ou CNPJ]";
+  const type = b.documentType || (doc.replace(/\D/g, "").length === 14 ? "CNPJ" : "CPF");
+  return `${type} ${doc}`;
+}

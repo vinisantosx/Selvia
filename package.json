@@ -11,7 +11,8 @@
     "build:site": "node --no-warnings scripts/build-site.mjs",
     "serve": "node scripts/serve.mjs",
     "preview:pdf": "node scripts/preview-pdf.mjs",
-    "test": "node --test integrations/kiwify-webhook/test scripts/test"
+    "test": "node --test integrations/kiwify-webhook/test scripts/test",
+    "social": "node --no-warnings scripts/build-social.mjs"
   },
   "devDependencies": {
     "@fontsource-variable/fraunces": "^5.1.0",

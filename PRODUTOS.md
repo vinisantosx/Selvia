@@ -4,9 +4,9 @@ Fonte única: `config/products.json`. Preços em centavos; mudar ali atualiza o 
 
 | Produto | Preço | Páginas | Revisão obrigatória |
 |---|---|---|---|
-| Projeto 15 Dias — Movimento, Alimentação e Bem-Estar | R$ 29,90 | 88 | Educação Física (CREF) + Nutrição (CRN) |
-| Planejamento Alimentar — 30 Dias de Organização e Equilíbrio | R$ 19,90 | 44 | Nutrição (CRN) |
-| Desafio 30 Dias — Construindo uma Rotina Mais Saudável | R$ 14,90 | 44 | Editorial; trechos de alimentação/movimento por CRN/CREF |
+| Projeto 15 Dias — Movimento, Alimentação e Bem-Estar | R$ 29,90 | 88 | Educação Física (CREF); alimentação baseada em fontes oficiais |
+| Planejamento Alimentar — 30 Dias de Organização e Equilíbrio | R$ 19,90 | 49 | Conteúdo educativo baseado em fontes oficiais; CRN recomendado |
+| Desafio 30 Dias — Construindo uma Rotina Mais Saudável | R$ 14,90 | 44 | Trechos de movimento: CREF |
 | Pilates do Zero — Guia Prático para Começar em Casa | R$ 19,90 | 48 | Educação Física (CREF) |
 | **Kit Completo Sálvia** (os 4) | **R$ 49,90** | — | — |
 
@@ -18,7 +18,7 @@ Para iniciantes, sedentários e quem quer organizar a rotina. Capítulos: 1 Boas
 Progressão: fase 1 (10–18 min; respiração, báscula, ponte, rotação, gato e vaca, ostra, alongamento) → fase 2 (18–25 min; + toque de pé, elevação de tronco, quatro apoios) → fase 3 (25–30 min; + extensão prona, Cem preparatório, perna lateral, alongamento sentado, rolamento em pé). Sem movimentos avançados nem equipamentos caros.
 
 ## 2. Planejamento Alimentar
-Antes de começar (o que o material não é) · 1 Introdução (10 passos do Guia Alimentar adaptados, macro e micronutrientes, fibras, hidratação, diversidade) · 2 Organizando a rotina (planejamento, compras, armazenamento, preparo, fora de casa) · 3 Cardápio de 30 dias (120 sugestões; café, almoço, lanche, jantar; **sem quantidades nem calorias**) · 4 16 receitas com ingredientes brasileiros · 5 Lista de compras por categoria · 6 Substituições e economia (alternativas, trocas, aproveitamento, orçamento) · 7 Planejador (4 semanas + acompanhamento) · Referências.
+Antes de começar (o que o material não é) · 1 Introdução (10 passos do Guia Alimentar adaptados, macro e micronutrientes, fibras, hidratação, diversidade) · 2 Organizando a rotina (planejamento, compras, armazenamento, preparo, fora de casa) · 3 Cardápio de 30 dias (120 sugestões; café, almoço, lanche, jantar; **sem quantidades nem calorias**) · 4 16 receitas com ingredientes brasileiros · 5 Lista de compras por categoria · 6 Substituições e economia (alternativas, trocas, aproveitamento, orçamento) · 7 Planejador (4 semanas + acompanhamento) · **Bônus Detetive de Rótulos** (diferencial): a lupa frontal da ANVISA com os limites do Anexo XV da IN 75/2020, o que a lupa *não* diz, a lista de ingredientes, os outros nomes do açúcar, a comparação por 100 g, a "Missão na despensa" e um teste de 30 segundos no mercado · Referências.
 
 ## 3. Desafio de Hábitos 30 Dias
 Boas-vindas · Avaliação inicial · Semanas 1–4 (organização e consciência; movimento e hidratação; alimentação e sono; consistência e continuidade) — cada dia com tema, objetivo, pequena tarefa, explicação, dica, checklist e observações; revisão + planejador ao fim de cada semana · Ferramentas: calendário de 30 dias, rastreador de hábitos, diário de evolução, avaliação final, plano de continuidade · Referências. Tarefas de 2 a 15 minutos, com regra explícita de flexibilidade.
@@ -30,4 +30,4 @@ Antes de começar · 1 Conhecendo o Pilates · 2 Preparação (espaço, vestuár
 Um produto Kiwify próprio que entrega os quatro PDFs (veja INTEGRACAO_KIWIFY.md). Comprador individual recebe só o produto comprado.
 
 ## Referências usadas (todas verificáveis)
-Guia Alimentar para a População Brasileira (MS, 2014) · Guia de Atividade Física para a População Brasileira (MS, 2021) · Alimentos Regionais Brasileiros (MS, 2015) · WHO Guidelines on Physical Activity and Sedentary Behaviour (2020) · WHO Healthy Diet fact sheet · TACO (NEPA/Unicamp, 2011) · Pilates & Miller (1945) · Wells, Kolt & Bialocerkowski (2012) · Kloubec (2010) · Lally et al. (2010) · Gollwitzer (1999) · Wood & Neal (2007) · Hirshkowitz et al. (2015) · Warburton et al. — PAR-Q+ (2011). Nenhuma estatística ou depoimento foi inventado. Não foram citados documentos da SBMEE porque não foi possível confirmar a referência exata; o revisor pode acrescentá-los.
+Guia Alimentar para a População Brasileira (MS, 2014) · Guia de Atividade Física para a População Brasileira (MS, 2021) · Alimentos Regionais Brasileiros (MS, 2015) · WHO Guidelines on Physical Activity and Sedentary Behaviour (2020) · WHO Healthy Diet fact sheet · Na cozinha com as frutas, legumes e verduras (MS/UFMG, 2016) · Desmistificando dúvidas sobre alimentação e nutrição (MS/UFMG, 2016) · ANVISA RDC 429/2020 e IN 75/2020 (rotulagem nutricional) · TACO (NEPA/Unicamp, 2011) · Pilates & Miller (1945) · Wells, Kolt & Bialocerkowski (2012) · Kloubec (2010) · Lally et al. (2010) · Gollwitzer (1999) · Wood & Neal (2007) · Hirshkowitz et al. (2015) · Warburton et al. — PAR-Q+ (2011). Nenhuma estatística ou depoimento foi inventado. Não foram citados documentos da SBMEE porque não foi possível confirmar a referência exata; o revisor pode acrescentá-los.

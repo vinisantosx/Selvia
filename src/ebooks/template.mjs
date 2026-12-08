@@ -1,6 +1,7 @@
 // Monta o HTML completo de um e-book a partir do módulo de conteúdo.
 import { logoHtml, BRAND, box } from "./components.mjs";
 import site from "../../config/site.json" with { type: "json" };
+import { docLabel } from "../shared/brand.mjs";
 
 const YEAR = 2026;
 
@@ -14,7 +15,7 @@ export const SAFETY = [
 
 function legalPage(book) {
   const owner = site.business.legalName || "[RAZÃO SOCIAL OU NOME DO RESPONSÁVEL]";
-  const doc = site.business.document || "[CNPJ/CPF]";
+  const doc = site.business.documentType === "CNPJ" || String(site.business.document || "").replace(/D/g, "").length === 14 ? docLabel(site.business) : "";
   return `<section class="legal">
   <div>${logoHtml({ name: BRAND, size: 26 })}</div>
   <div style="margin-top:8mm">
@@ -27,7 +28,7 @@ function legalPage(book) {
     <h4>Revisão técnica</h4>
     <p>${book.reviewNote}</p>
     <h4>Direitos autorais</h4>
-    <p>© ${YEAR} ${BRAND} — ${owner} — ${doc}. Todos os direitos reservados. Este arquivo é licenciado para uso pessoal do comprador. É proibido reproduzir, revender, compartilhar ou distribuir este material, no todo ou em parte, sem autorização por escrito (Lei nº 9.610/1998).</p>
+    <p>© ${YEAR} ${BRAND} — ${owner}${doc ? ` — ${doc}` : ""}. Todos os direitos reservados. Este arquivo é licenciado para uso pessoal do comprador. É proibido reproduzir, revender, compartilhar ou distribuir este material, no todo ou em parte, sem autorização por escrito (Lei nº 9.610/1998).</p>
     <p>Ilustrações originais ${BRAND}. Tipografia: Fraunces e Inter (SIL Open Font License).</p>
   </div>
 </section>`;

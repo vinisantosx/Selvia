@@ -17,7 +17,7 @@ fs.mkdirSync(OUT, { recursive: true });
 // Páginas mostradas na landing (localizadas pelo texto, para não depender do número da página).
 const SAMPLES = {
   "projeto-15-dias": [["Hoje não existe certo ou errado", "Dia 1 — exercícios com execução e respiração"], ["Fiz a sessão de hoje", "Dia 1 — alimentação, desafio e checklist"], ["Calendário de 15 dias", "Calendário de acompanhamento"]],
-  "planejamento-alimentar-30-dias": [["Feijão de todo dia", "Receitas práticas"], ["Lanche Jantar", "Cardápio ilustrativo de 30 dias"], ["Verduras e legumes", "Lista de compras por categoria"]],
+  "planejamento-alimentar-30-dias": [["Feijão de todo dia", "Receitas práticas"], ["Lanche Jantar", "Cardápio ilustrativo de 30 dias"], ["A lupa aparece quando", "Bônus Detetive de rótulos"]],
   "desafio-habitos-30-dias": [["Anote, ao fim do dia, como foram suas horas", "Um dia do desafio"], ["Rastreador de hábitos", "Rastreador de hábitos"], ["Plano de continuidade — próximos 30 dias", "Plano de continuidade"]],
   "pilates-do-zero": [["Shoulder bridge", "Ficha ilustrada de movimento"], ["Sequência A — Despertar", "Sequências introdutórias"], ["Movimentos em um olhar", "Glossário ilustrado"]],
 };

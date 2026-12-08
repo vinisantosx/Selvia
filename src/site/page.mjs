@@ -1,5 +1,5 @@
 // Template da landing page. Todo o conteúdo comercial vem de config/products.json e config/site.json.
-import { logoHtml, markSvg, formatBRL, escapeHtml as esc } from "../shared/brand.mjs";
+import { logoHtml, markSvg, formatBRL, docLabel, escapeHtml as esc } from "../shared/brand.mjs";
 
 const ICON = {
   move: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="17" cy="6" r="2.6"/><path d="M8 27l5-7 4 3 4-8 5 2M13 20l2-7 6-1"/></svg>',
@@ -267,7 +267,7 @@ ${canonical ? `<meta property="og:url" content="${canonical}">` : ""}
     </div>
   </div>
   <div class="wrap footer-legal">
-    <p>${site.business.legalName ? esc(site.business.legalName) : "[Razão social ou nome do responsável]"} · ${site.business.document ? esc(site.business.document) : "[CNPJ/CPF]"}${site.business.city ? ` · ${esc(site.business.city)}` : ""}</p>
+    <p>${site.business.legalName ? esc(site.business.legalName) : "[Razão social ou nome do responsável]"} · ${esc(docLabel(site.business))}${site.business.address ? ` · ${esc(site.business.address)}` : (site.business.city ? ` · ${esc(site.business.city)}` : " · [Endereço]")}</p>
     <p>Pagamentos processados pela Kiwify. © ${new Date().getFullYear()} ${esc(brand)}. Todos os direitos reservados.</p>
   </div>
 </footer>

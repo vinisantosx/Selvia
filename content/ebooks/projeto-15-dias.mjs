@@ -240,7 +240,7 @@ export default {
   kicker: "Movimento · Alimentação · Bem-estar",
   tone: "sage",
   coverNote: "Programa guiado",
-  reviewNote: "Exercícios: revisão obrigatória por profissional de Educação Física habilitado (CREF). Orientações alimentares: revisão obrigatória por nutricionista habilitado (CRN). Nomes e registros dos revisores: [PREENCHER APÓS A REVISÃO].",
+  reviewNote: "Exercícios: revisão obrigatória por profissional de Educação Física (CREF). Alimentação: conteúdo educativo baseado em publicações oficiais (ver Referências); não é prescrição dietética nem orientação individual. Nome e registro do revisor de Educação Física: [PREENCHER APÓS A REVISÃO].",
   coverArt: `<div class="cover-art">${figure("rotacao-joelhos", { label: "Ilustração" })}</div>`,
   backText: "Quinze dias não mudam uma vida. Mas podem ser o começo de uma rotina que muda.",
   chapters: [

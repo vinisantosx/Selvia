@@ -89,3 +89,8 @@ const size = (dir) => fs.readdirSync(dir, { withFileTypes: true }).reduce((s, d)
 console.log(`✓ dist/ gerado — ${Math.round(size(DIST) / 1024)} KB · kit: soma ${sumCents / 100} → ${catalog.kit.priceCents / 100} (economia ${savingCents / 100}, ${kitMath.savingPct}%)`);
 const pending = [...catalog.products, catalog.kit].filter((p) => p.status !== "published" || !p.checkoutUrl).map((p) => p.id);
 if (pending.length) console.log(`ℹ Botões em "Em breve" (status ≠ published ou sem checkoutUrl): ${pending.join(", ")}`);
+
+// Aviso: vender exige identificação do fornecedor (Decreto 7.962/2013, art. 2º).
+const sells = [...catalog.products, catalog.kit].some((p) => p.status === "published" && p.checkoutUrl);
+const missing = ["legalName", "document", "address", "email"].filter((k) => !String(site.business[k] || "").trim());
+if (sells && missing.length) console.warn(`⚠ Há produtos à venda, mas faltam dados do fornecedor em config/site.json → business: ${missing.join(", ")} (Decreto 7.962/2013).`);

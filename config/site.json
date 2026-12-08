@@ -17,11 +17,13 @@
   },
   "business": {
     "legalName": "",
+    "documentType": "",
     "document": "",
+    "address": "",
     "email": "",
     "whatsapp": "",
     "city": "",
-    "_note": "Razão social/nome do responsável e CNPJ/CPF aparecem no rodapé e nas políticas. Obrigatório pelo Código de Defesa do Consumidor (Decreto 7.962/2013) antes de vender."
+    "_note": "Decreto 7.962/2013, art. 2º: nome, CPF ou CNPJ e endereço físico e eletrônico do fornecedor, em local de destaque. Sem CNPJ: legalName = seu nome completo, documentType = \"CPF\", document = seu CPF. O CPF aparece no site e nas políticas, mas não nos PDFs. address: endereço completo (ou caixa postal/endereço comercial). Veja CHECKLIST_LANCAMENTO.md."
   },
   "social": {
     "instagram": "",
